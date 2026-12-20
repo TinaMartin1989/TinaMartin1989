@@ -1,16 +1,13 @@
-## Hi there 👋
+# Howdy, I'm TinaMartin1989
 
-<!--
-**TinaMartin1989/TinaMartin1989** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher. Just building things.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Learning Romanian and Catalan
+- ⚡ Into photography and cycling
+- SQL
+- TypeScript & Next.js
+- Haskell
+- Kotlin
+- Python
+- Java & Kotlin
+- Java
